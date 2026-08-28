@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F4F8FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="20dp"
+            android:text="Edit Weather Record"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1F2937" />
+
+        <TextView
+            android:id="@+id/tvEditLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Location"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#374151" />
+
+        <EditText
+            android:id="@+id/etEditLocation"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Location"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@drawable/edittext_background" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Temperature"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#374151" />
+
+        <EditText
+            android:id="@+id/etEditTemperature"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Temperature"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@drawable/edittext_background" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Weather Condition"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#374151" />
+
+        <EditText
+            android:id="@+id/etEditCondition"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Weather condition"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@drawable/edittext_background" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Humidity"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#374151" />
+
+        <EditText
+            android:id="@+id/etEditHumidity"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Humidity"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@drawable/edittext_background" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Wind Speed"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#374151" />
+
+        <EditText
+            android:id="@+id/etEditWindSpeed"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="8dp"
+            android:hint="Wind speed"
+            android:inputType="text"
+            android:padding="12dp"
+            android:background="@drawable/edittext_background" />
+
+        <Button
+            android:id="@+id/btnUpdateWeather"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="30dp"
+            android:text="UPDATE WEATHER"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/button_background" />
+
+        <Button
+            android:id="@+id/btnCancelEdit"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:text="CANCEL"
+            android:textSize="16sp"
+            android:textColor="#1565C0"
+            android:background="#E3F2FD" />
+
+    </LinearLayout>
+
+</ScrollView>
